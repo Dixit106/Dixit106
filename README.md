@@ -1,6 +1,6 @@
-<!-- Playful Anime / RPG Wave Banner -->
+<!-- Animated Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:090410,40:4c1d95,75:be185d,100:00ff9c&height=210&section=header&text=TheOrphic&fontSize=62&fontColor=00ff9c&animation=twinkling&fontAlignY=38&desc=LV.18%20Builder%20%E2%80%A2%20Pixels%2C%20PCBs%20%26%20Late-Night%20Code&descAlignY=63&descSize=17&descColor=f0abfc" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090410,45:3b0764,80:9d174d,100:00ff9c&height=200&section=header&text=TheOrphic&fontSize=60&fontColor=00ff9c&animation=fadeIn&fontAlignY=35&desc=Code%20%E2%80%A2%20Circuits%20%E2%80%A2%20Pixels&descAlignY=58&descSize=18&descColor=f0abfc" width="100%" />
 </div>
 
 <!-- Typing Terminal Bio -->
@@ -9,9 +9,6 @@
 </div>
 
 <br/>
-
-<!-- Bonus Anime Sprite Anchor (Floats neatly on the right) -->
-<img src="https://raw.githubusercontent.com/Dixit106/Dixit106/main/assets/magari.gif" width="76" align="right" alt="pixel companion" />
 
 ### ⚡ Tech Stack & Tools
 <div align="left">
@@ -38,11 +35,6 @@
 
 <br/>
 
-<!-- Bonus Neoweb / Retro Footer Strip -->
 <div align="center">
-  <a href="https://dixit106.hackclub.app">
-    <img src="https://img.shields.io/badge/%F0%9F%91%BE_DIXIT'S_DMN-ENTER_SHRINE-090410?style=flat-square&labelColor=be185d&color=00ff9c" alt="Enter Shrine" />
-  </a>
-  <img src="https://img.shields.io/badge/STATUS-ONLINE_%E2%97%89-090410?style=flat-square&labelColor=4c1d95&color=00ff9c" alt="Status Online" />
-  <img src="https://img.shields.io/badge/MADE_ON-ARCH_%26_HYPRLAND-090410?style=flat-square&labelColor=090410&color=f0abfc" alt="Arch Linux" />
+  <sub><i>// 👾 powering up local machines & pixel shrines — <a href="https://dixit106.hackclub.app">enter the shrine</a></i></sub>
 </div>

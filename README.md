@@ -1,16 +1,34 @@
-## Hi there 👋
+<!-- Animated Wave Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d8ff&height=200&section=header&text=Dixit&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Systems%20%7C%20AI%2FRL%20%7C%20Hardware%20Builder&descAlignY=58&descSize=18" width="100%" />
+</div>
 
-<!--
-**Dixit106/Dixit106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Typing Terminal Bio -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00D8FF&center=true&vCenter=true&width=650&lines=Building+local-first+AI+%26+RL+agents;Ricing+Arch+Linux+%26+homelab+servers;Designing+custom+PCBs+%26+embedded+hardware" alt="Typing SVG" />
+</div>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Tech Stack & Tools
+<div align="left">
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <img src="https://img.shields.io/badge/Arch_Linux-0d1117?style=for-the-badge&logo=archlinux&logoColor=1793D1" />
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" />
+  <img src="https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/KiCad-0d1117?style=for-the-badge&logo=kicad&logoColor=314CB0" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" />
+</div>
+
+<br/>
+
+### 📊 Live GitHub Telemetry
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Dixit106&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dixit106&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Dixit106&theme=tokyonight&hide_border=true&background=0d1117" />
+</div>

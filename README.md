@@ -1,11 +1,11 @@
 <!-- Animated Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d8ff&height=200&section=header&text=Dixit&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Systems%20%7C%20AI%2FRL%20%7C%20Hardware%20Builder&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d8ff&height=200&section=header&text=TheOrphic&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=First-Principles%20Tinkerer%20%7C%20Local-First%20Builder%20%7C%20Digital%20Explorer&descAlignY=58&descSize=17" width="100%" />
 </div>
 
 <!-- Typing Terminal Bio -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00D8FF&center=true&vCenter=true&width=650&lines=Building+local-first+AI+%26+RL+agents;Ricing+Arch+Linux+%26+homelab+servers;Designing+custom+PCBs+%26+embedded+hardware" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00D8FF&center=true&vCenter=true&width=700&lines=Building+weird+desktop+companions+%26+RL+agents;Ricing+Linux%2C+homelabbing+%26+soldering+custom+PCBs;Crafting+retro+web+shrines+%26+terminal+tools;Chasing+curiosity+from+first+principles" alt="Typing SVG" />
 </div>
 
 <br/>

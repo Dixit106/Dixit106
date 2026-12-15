@@ -1,11 +1,11 @@
 <!-- Animated Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090410,45:3b0764,80:9d174d,100:00ff9c&height=200&section=header&text=TheOrphic&fontSize=60&fontColor=00ff9c&animation=fadeIn&fontAlignY=35&desc=First-Principles%20Tinkerer%20%7C%20Local-First%20Builder%20%7C%20Digital%20Explorer&descAlignY=58&descSize=17&descColor=f0abfc" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090410,45:3b0764,80:9d174d,100:00ff9c&height=200&section=header&text=TheOrphic&fontSize=60&fontColor=00ff9c&animation=fadeIn&fontAlignY=35&desc=Code%20%E2%80%A2%20Circuits%20%E2%80%A2%20Pixels&descAlignY=58&descSize=18&descColor=f0abfc" width="100%" />
 </div>
 
 <!-- Typing Terminal Bio -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Building+weird+desktop+companions+%26+RL+agents;Ricing+Linux%2C+homelabbing+%26+soldering+custom+PCBs;Crafting+retro+web+shrines+%26+terminal+tools;Chasing+curiosity+from+first+principles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=00FF9C&center=true&vCenter=true&width=720&lines=Giving+local+LLMs+a+pixel-art+body+and+a+voice;Training+RL+agents+to+land+rockets+from+scratch;Soldering+custom+macropads+%26+ricing+Arch+Linux;Hand-crafting+retro+web+shrines+%26+terminal+tools" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -31,4 +31,10 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Dixit106&theme=radical&hide_border=true&background=090410&ring=ff007f&fire=00ff9c&currStreakLabel=00ff9c" />
+</div>
+
+<br/>
+
+<div align="center">
+  <sub><i>// 👾 powering up local machines & pixel shrines — <a href="https://dixit106.hackclub.app">enter the shrine</a></i></sub>
 </div>
